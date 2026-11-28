@@ -65,6 +65,30 @@ A táblázat utólagos kvalitatív összefoglaló, nem korábban számszerűsít
 
 A követelményeket iteratív fejlesztés, tulajdonosi visszajelzések és ismételt auditok alapján pontosítottam a V24-es éles változatig.
 
+### 4.1. Termékbemutatás és felhasználói élmény
+
+![Az új főoldal asztali nézetben](fooldal.png)
+
+*1. ábra – Az új főoldal: áttekinthető termékkínálat, közvetlen kapcsolatfelvétel és egységes arculat.*
+
+![Részletes termékoldal](termekoldal.png)
+
+*2. ábra – Termékoldal: termékinformációk, kiszerelésenkénti árak, egységárak és kapcsolatfelvételi lehetőségek.*
+
+### 4.2. Az ügyféligény összeállításának támogatása
+
+![Ár- és tömegkalkulátor kitöltött tesztpéldával](kalkulator.png)
+
+*3. ábra – Interaktív kalkulátor: tételenkénti részösszegek, teljes nettó tömeg és tájékoztató végösszeg. A képen fiktív tesztadat szerepel; nem tényleges vásárlás. Az összeállított üzenet a személyes egyeztetést támogatja, nem automatikus rendelés.*
+
+### 4.3. Mobilhasználat
+
+<img src="mobilnezet.png" alt="Mobilnézet közvetlen kapcsolatfelvételi gombokkal" width="360">
+
+*4. ábra – Mobilra optimalizált tartalom és folyamatosan elérhető hívás-, SMS- és Messenger-gombok.*
+
+A képernyőképek az élesítéskori állapotot szemléltetik; az árak és a tartalmak később változhatnak.
+
 ## 5. Jogi, adatvédelmi és szabályozási követelmények
 
 A fejlesztés során kiemelt figyelmet fordítottam a vonatkozó jogszabályi, adatvédelmi és fogyasztóvédelmi követelmények azonosítására és figyelembevételére. Ezek külön munkaterületet képeztek, a funkciók, adatáramlások és tartalmak tervezésének részeként.
