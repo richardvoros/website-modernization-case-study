@@ -4,6 +4,11 @@
 **Esettanulmány | Business Analysis · Process Improvement · IT-rendszerszervezés**  
 Élesítés: 2026. november 28. | Üzleti hatás: mérés alatt
 
+> **Szakmai folytatás – 2026. december 11.**  
+> [Az élesítéstől a folyamatos fejlesztésig – adatvezérelt SEO, minőségbiztosítás és üzleti kockázatkezelés (HU / EN)](SEO_UPDATE_2026-12-11.md)
+>
+> Az élesítést követő audit, célzott hibajavítás és mérési keretrendszer bemutatása.
+
 ## 1. Kiindulási helyzet – AS-IS
 
 A vállalkozás a termékei bemutatására WordPress-alapú webáruház-technológiát használt. Az értékesítés támogatására külön online rendelési felületet is bevezetett, amelyet a közösségi médiában népszerűsített.
@@ -182,7 +187,7 @@ A fejlesztésben AI-támogatást alkalmaztam az elemzéshez, dokumentáláshoz �
 
 | Mutató | Igazolt állapot |
 |---|---|
-| Éles változat | V24, 2026. november 28. |
+| Éles változat | V25, 2026. december 11. (eredeti élesítés: V24, november 28.) |
 | Bemutatott mézfajták | 5 |
 | Webhelytérkép URL-jei | 15 |
 | Történeti SEO URL-leltár | 35 besorolt URL |
