@@ -56,6 +56,8 @@ A digitális fejlesztés értékét nem a módosítások száma, hanem a tényle
 
 A nyilvános összefoglaló nem közöl belső konfigurációkat, ügyféladatokat, pénzügyi adatokat vagy biztonsági mentéseket.
 
+**[← Vissza az esettanulmány főoldalára](README.md)**
+
 ---
 
 ## English – From deployment to continuous improvement
@@ -97,4 +99,4 @@ The value of digital modernization is determined by alignment with business need
 
 This public summary excludes internal configurations, customer information, financial data and backups.
 
-[Back to the main case study](README.md)
+**[← Back to the main case study](README.md)**
